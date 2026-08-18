@@ -1,0 +1,34 @@
+{
+  "name": "shbys-hims-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SHBYS — Afghan Hospital Information Management System (web)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@emotion/cache": "^11.13.1",
+    "@emotion/react": "^11.13.3",
+    "@emotion/styled": "^11.13.0",
+    "@mui/icons-material": "^6.1.6",
+    "@mui/material": "^6.1.6",
+    "@mui/material-nextjs": "^6.1.6",
+    "@tanstack/react-query": "^5.59.16",
+    "next": "^15.0.3",
+    "next-intl": "^3.25.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "stylis": "^4.3.4",
+    "stylis-plugin-rtl": "^2.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}

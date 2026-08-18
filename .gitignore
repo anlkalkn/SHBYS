@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+
+# Node / Next.js (frontend)
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+
+# .NET (backend)
+bin/
+obj/
+*.user
+.vs/
+appsettings.*.local.json
+
+# Logs
+npm-debug.log*
+*.log

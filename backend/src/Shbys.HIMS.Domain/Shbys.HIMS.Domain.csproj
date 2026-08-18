@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Shbys.HIMS.Domain</RootNamespace>
+  </PropertyGroup>
+
+  <!-- Domain has NO external dependencies (Clean Architecture core). -->
+
+</Project>
